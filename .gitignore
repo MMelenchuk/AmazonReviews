@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+*.zip
+/train.json
+/valid.json
+/test.json
+/errors.json
+*.pt
+*.log
